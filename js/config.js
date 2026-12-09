@@ -66,13 +66,13 @@ window.PORTFOLIO_CONFIG = {
       imageAlt: "Add a FitRetain project screenshot in js/config.js",
       tech: ["Python", "Flask", "SQLite", "UI/UX Prototyping"],
       github: "",
-      demo: ""
+      demo: "https://fitretain-live.onrender.com"
     },
     {
       id: "yulky-gamer",
       category: "PROJECT 06 / GAMING WEBSITE",
       title: "Yulky Gamer",
-      description: "Project description to be added.",
+      description: "A gaming website where Minecraft players can find game downloads and related information.",
       image: "",
       imageAlt: "Add a Yulky Gamer project screenshot in js/config.js",
       tech: [],
