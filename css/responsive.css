@@ -1,0 +1,445 @@
+@media (max-width: 980px) {
+  .container {
+    width: min(100% - 40px, 850px);
+  }
+
+  .nav-shell {
+    gap: 9px;
+    padding-inline: 0;
+  }
+
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-photo-card {
+    grid-row: span 2;
+  }
+
+  .nav-links {
+    gap: 0;
+  }
+
+  .nav-links a {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 680px;
+    grid-template-columns: minmax(0, 1.05fr) minmax(290px, .95fr);
+    gap: 32px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-card {
+    min-height: 200px;
+  }
+
+  .project-card,
+  .project-card:nth-child(-n+2) {
+    grid-column: span 3;
+  }
+
+  .project-card:last-child:nth-child(odd) {
+    grid-column: 2 / span 4;
+  }
+
+  .contact-section {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  .container {
+    width: min(100% - 32px, 560px);
+  }
+
+  .nav-shell {
+    min-height: 60px;
+    gap: 6px;
+    padding: 6px 0;
+  }
+
+  .brand {
+    gap: 0;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 9px);
+    right: 16px;
+    left: 16px;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 3px;
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--surface-low) 96%, transparent);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px);
+  }
+
+  .menu-open .nav-links {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .nav-actions {
+    gap: 5px;
+  }
+
+  .icon-button {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nav-hire {
+    min-height: 32px;
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+
+  .menu-toggle {
+    display: inline-grid;
+  }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 58px 38px;
+  }
+
+  .availability {
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 10.1vw, 56px);
+    letter-spacing: -.06em;
+  }
+
+  .hero-role {
+    margin-top: 13px;
+    font-size: 20px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    gap: 9px;
+    margin-top: 22px;
+  }
+
+  .hero-actions .button {
+    min-height: 42px;
+    padding-inline: 12px;
+    font-size: 12px;
+  }
+
+  .social-row {
+    gap: 6px;
+    margin-top: 23px;
+  }
+
+  .social-label,
+  .social-chip {
+    font-size: 10px;
+  }
+
+  .hero-art {
+    margin-inline: auto;
+    width: min(100%, 420px);
+  }
+
+  .content-section {
+    padding-block: 42px;
+    scroll-margin-top: 78px;
+  }
+
+  .section-heading {
+    margin-bottom: 21px;
+  }
+
+  .section-heading h2,
+  .contact-copy h2 {
+    font-size: 27px;
+  }
+
+  .section-heading-wide {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .section-summary {
+    font-size: 12px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-card {
+    grid-row: auto;
+  }
+
+  .about-photo-frame,
+  .profile-photo-placeholder {
+    min-height: 280px;
+  }
+
+  .about-intro {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .about-facts {
+    gap: 9px;
+  }
+
+  .fact-card {
+    min-height: 72px;
+    gap: 9px;
+    padding: 10px;
+  }
+
+  .fact-card p {
+    font-size: 10px;
+  }
+
+  .skills-grid {
+    gap: 10px;
+  }
+
+  .skill-card {
+    min-height: 212px;
+    padding: 15px;
+  }
+
+  .skill-card h3 {
+    font-size: 13px;
+  }
+
+  .skill-card p {
+    font-size: 11px;
+  }
+
+  .tag-list {
+    gap: 5px;
+  }
+
+  .tag-list span {
+    padding: 4px 6px;
+    font-size: 8px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .project-card,
+  .project-card:nth-child(-n+2),
+  .project-card:last-child:nth-child(odd) {
+    grid-column: span 1;
+  }
+
+  .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .project-preview {
+    height: 145px;
+  }
+
+  .preview-placeholder {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .project-content {
+    padding: 13px 12px 12px;
+  }
+
+  .project-category {
+    font-size: 8px;
+  }
+
+  .project-title {
+    font-size: 14px;
+  }
+
+  .project-description {
+    min-height: 90px;
+    font-size: 10px;
+  }
+
+  .project-details-link {
+    font-size: 9px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 0;
+    padding: 15px;
+  }
+
+  .service-card h3 {
+    font-size: 13px;
+  }
+
+  .service-card p {
+    font-size: 11px;
+  }
+
+  .journey-list {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-item {
+    grid-template-columns: 89px 1fr;
+    gap: 10px;
+    padding-block: 16px;
+  }
+
+  .journey-item h3 {
+    font-size: 13px;
+  }
+
+  .journey-item p {
+    font-size: 11px;
+  }
+
+  .resume-card {
+    padding: 17px;
+  }
+
+  .resume-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .resume-top h3 {
+    font-size: 20px;
+  }
+
+  .resume-content {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-bottom: 66px;
+  }
+
+  .contact-intro {
+    font-size: 12px;
+  }
+
+  .contact-form {
+    gap: 8px 10px;
+    padding: 16px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding-block: 17px;
+  }
+
+  .footer-links {
+    gap: 14px;
+  }
+
+  .back-to-top {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+@media (max-width: 390px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .brand-name {
+    max-width: 78px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .hero-actions .button {
+    gap: 6px;
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+
+  .fact-card {
+    align-items: flex-start;
+  }
+
+  .fact-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-field,
+  .form-field-wide,
+  .form-bottom,
+  .prepared-email {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 350px) {
+  .brand-name {
+    display: none;
+  }
+
+  .nav-hire {
+    padding-inline: 7px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card:last-child:nth-child(odd) {
+    grid-column: span 1;
+  }
+}
