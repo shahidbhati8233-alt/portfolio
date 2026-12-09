@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Shahid Khan is an independent web developer and digital creator building clean, responsive websites and practical digital experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shahid Khan — Web Developer &amp; Digital Creator">
+  <meta property="og:description" content="Clean, responsive web experiences for businesses and people with ideas.">
+  <meta property="og:image" content="assets/icons/favicon.svg">
+  <meta name="color-scheme" content="dark light">
+  <title>Shahid Khan — Web Developer &amp; Digital Creator</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('sk-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      console.warn('Theme preference could not be restored.', error);
+    }
+  </script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Shahid Khan, home">
+        <span class="brand-name" data-name>Shahid Khan</span>
+      </a>
+      <ul class="nav-links" id="primary-menu">
+        <li><a href="#home" data-nav-link="home" aria-current="location">Home</a></li>
+        <li><a href="#about" data-nav-link="about">About</a></li>
+        <li><a href="#skills" data-nav-link="skills">Skills</a></li>
+        <li><a href="#projects" data-nav-link="projects">Projects</a></li>
+        <li><a href="#resume" data-nav-link="resume">Resume</a></li>
+        <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        </button>
+        <a class="button button-small button-primary nav-hire" href="#contact">Hire Me</a>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-menu" aria-expanded="false">
+          <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="availability"><span class="status-dot"></span><span data-availability>Available for Freelance Projects</span></p>
+          <p class="eyebrow">Independent web developer <span class="eyebrow-separator">/</span> <span data-location>Rajasthan, India</span></p>
+          <h1 id="hero-title">Hi, I’m <span class="text-gradient" data-name>Shahid Khan</span>.</h1>
+          <p class="hero-role" data-title>Web Developer &amp; Digital Creator</p>
+          <p class="hero-description">I design and build modern, responsive and user-friendly digital experiences that help businesses grow online.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="button button-secondary" href="#about">About Me</a>
+          </div>
+          <div class="social-row">
+            <span class="social-label">Connect:</span>
+            <a class="social-chip" data-social="github" href="https://github.com/shahidkhan-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+            <a class="social-chip" data-social="linkedin" href="https://linkedin.com/in/shahidkhan-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+            <a class="social-chip" data-email-link aria-label="Email Shahid Khan">Email</a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-label="Featured work">
+          <article class="hero-feature card" data-hero-feature>
+            <div class="feature-topline"><span class="mono-label" data-feature-label>SELECTED WORK / 01</span><a class="feature-link" href="#projects" aria-label="See all projects"><svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            <div class="feature-image" data-feature-image><img src="assets/images/studyhub.webp" alt="StudyHub platform project preview"></div>
+            <div class="feature-caption"><div><p class="section-kicker" data-feature-kicker>EDTECH PLATFORM</p><h2 data-feature-title>StudyHub</h2><p data-feature-description>An educational resource platform for students.</p></div><span class="feature-index" data-feature-index>01</span></div>
+            <div class="feature-footer"><span data-feature-footer>FEATURED PROJECT</span><a href="#projects">View projects</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section section-anchor" id="about" aria-labelledby="about-title">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 / ABOUT ME</p>
+          <h2 id="about-title">Crafting clean, practical web solutions.</h2>
+        </div>
+        <div class="about-grid">
+          <figure class="card about-photo-card reveal">
+            <div class="about-photo-frame" data-profile-photo role="img" aria-label="Profile photo placeholder">
+              <div class="profile-photo-placeholder" data-profile-placeholder>
+                <span class="profile-initials" data-initials>SK</span>
+                <span class="profile-photo-note">ADD YOUR PHOTO</span>
+              </div>
+            </div>
+            <figcaption class="about-photo-caption">
+              <span class="section-kicker">INDEPENDENT WEB DEVELOPER</span>
+              <strong data-name>Shahid Khan</strong>
+              <span data-location>Rajasthan, India</span>
+            </figcaption>
+          </figure>
+          <article class="card about-intro reveal">
+            <span class="card-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="M12 3a7 7 0 0 0-4 12.74V19h8v-3.26A7 7 0 0 0 12 3Z"/><path d="M9 22h6m-5-6h4"/></svg></span>
+            <h3>Introduction</h3>
+            <p data-about>I’m a passionate web developer and student who enjoys turning ideas into functional and visually appealing websites. I focus on creating clean interfaces, responsive layouts and practical digital solutions for businesses.</p>
+          </article>
+          <div class="about-facts">
+            <article class="card fact-card reveal"><span class="fact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3>Location</h3><p data-location>Rajasthan, India</p></div></article>
+            <article class="card fact-card reveal"><span class="fact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg></span><div><h3>Role</h3><p>Independent Web Developer</p></div></article>
+            <article class="card fact-card reveal"><span class="fact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5m4-2v6"/></svg></span><div><h3>Education</h3><p>Currently a student</p></div></article>
+            <article class="card fact-card reveal"><span class="fact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span><div><h3>Interests</h3><p>Coding, technology, web design and digital innovation</p></div></article>
+            <article class="card fact-card fact-wide reveal"><span class="fact-icon fact-green" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><div><h3>Availability</h3><p>Freelance and project-based work</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-anchor" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 / TECHNICAL SKILLS</p>
+          <h2 id="skills-title">Tools &amp; technologies I build with.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card skill-card reveal"><span class="skill-symbol" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m8 17-5-5 5-5m8 10 5-5-5-5m-3 7 2-4"/></svg></span><h3>Frontend Development</h3><p>Responsive layouts &amp; interactive UI</p><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Web Design</span></div></article>
+          <article class="card skill-card reveal"><span class="skill-symbol" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>Backend &amp; Database</h3><p>Server logic &amp; structured data</p><div class="tag-list"><span>Python</span><span>Flask</span><span>SQLite</span></div></article>
+          <article class="card skill-card reveal"><span class="skill-symbol" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9l2 2-2 2m4 0h4"/></svg></span><h3>Development Tools</h3><p>Version control &amp; cloud deployment</p><div class="tag-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Render</span></div></article>
+          <article class="card skill-card reveal"><span class="skill-symbol" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m14 4 6 6M4 20l5.5-1.2L20 8.3 15.7 4 5.2 14.5 4 20Z"/><path d="m13 6 5 5"/></svg></span><h3>Creative Skills</h3><p>Interface design &amp; modern workflows</p><div class="tag-list"><span>UI/UX Design</span><span>Website Prototyping</span><span>Video Editing</span><span>AI-assisted Development</span></div></article>
+        </div>
+      </section>
+
+      <section class="content-section section-anchor" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading section-heading-wide reveal">
+          <div><p class="section-kicker">03 / FEATURED PROJECTS</p><h2 id="projects-title">Selected work &amp; digital products.</h2></div>
+          <p class="section-summary">Real-world websites and product concepts built for clarity, speed, and conversion.</p>
+        </div>
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+        <noscript><p class="card no-script-note">Enable JavaScript to view project details and interactive features.</p></noscript>
+      </section>
+
+      <section class="content-section section-anchor" id="services" aria-labelledby="services-title">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 / SERVICES</p>
+          <h2 id="services-title">How I can help your business.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="card service-card reveal"><span class="service-index">01</span><div><h3>Business Website Development</h3><p>End-to-end custom websites built to establish credibility and convert visitors into inquiries.</p></div></article>
+          <article class="card service-card reveal"><span class="service-index">02</span><div><h3>Responsive Website Design</h3><p>Mobile-first interfaces that adapt cleanly across phones, tablets, and wide desktop displays.</p></div></article>
+          <article class="card service-card reveal"><span class="service-index">03</span><div><h3>Portfolio &amp; Landing Pages</h3><p>High-impact personal brand sites and focused product landing pages with crisp visual hierarchy.</p></div></article>
+          <article class="card service-card reveal"><span class="service-index">04</span><div><h3>WhatsApp Ordering Websites</h3><p>Frictionless digital catalogs and QR menus that route customer orders directly to WhatsApp.</p></div></article>
+        </div>
+      </section>
+
+      <section class="content-section section-anchor" id="journey" aria-labelledby="journey-title">
+        <div class="section-heading reveal">
+          <p class="section-kicker">05 / JOURNEY</p>
+          <h2 id="journey-title">Education &amp; Development Journey.</h2>
+        </div>
+        <ol class="journey-list">
+          <li class="journey-item reveal"><span class="journey-number">STEP 01</span><div><h3>Current Education</h3><p>Balancing ongoing academic studies in Rajasthan, India while building a strong foundation in computer science and modern software principles.</p></div></li>
+          <li class="journey-item reveal"><span class="journey-number">STEP 02</span><div><h3>Web Development Learning</h3><p>Mastering semantic HTML5, CSS3, JavaScript, Python, Flask, and SQLite through hands-on experimentation and UI/UX prototyping.</p></div></li>
+          <li class="journey-item reveal"><span class="journey-number">STEP 03</span><div><h3>Personal Projects</h3><p>Designing and shipping practical concepts including Red Rose School Website, StudyHub, BROZA Clothing, Café QR Menu, and FitRetain.</p></div></li>
+          <li class="journey-item reveal"><span class="journey-number">STEP 04 / PRESENT</span><div><h3>Freelance Development Journey</h3><p>Partnering with local businesses and founders on freelance and project-based web development with a focus on clarity and results.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="content-section section-anchor" id="resume" aria-labelledby="resume-title">
+        <div class="section-heading reveal">
+          <p class="section-kicker">06 / DIGITAL RESUME</p>
+          <h2 id="resume-title">Curriculum Vitae &amp; Snapshot.</h2>
+        </div>
+        <article class="resume-card card reveal">
+          <div class="resume-top">
+            <div><p class="mono-label">DIGITAL RESUME / 2026</p><h3 data-name>Shahid Khan</h3><p class="resume-role" data-title>Independent Web Developer &amp; Digital Creator</p><p class="resume-location"><span data-location>Rajasthan, India</span> <span aria-hidden="true">·</span> <span data-email-display>Add email in js/config.js</span></p></div>
+            <div class="resume-actions"><button class="button button-secondary button-small" type="button" data-open-resume>Preview Resume</button></div>
+          </div>
+          <div class="resume-content">
+            <div><h4>Professional Summary</h4><p>Passionate web developer and student focused on turning ideas into functional, visually appealing websites. Experienced in building clean interfaces, responsive layouts, and practical digital solutions for businesses.</p></div>
+            <div><h4>Featured Projects</h4><ul class="resume-projects"><li><strong>Red Rose School Website:</strong> Modern educational site with admissions, events, and faculty profiles.</li><li><strong>StudyHub:</strong> Student resource platform for study notes, practice papers, and revision materials.</li><li><strong>BROZA Clothing Website:</strong> Fashion ecommerce concept with product browsing and WhatsApp ordering.</li><li><strong>Café QR Menu:</strong> Digital restaurant menu and ordering flow for cafés and restaurants.</li><li><strong>FitRetain:</strong> Gym management dashboard concept with attendance, revenue, and retention insights.</li></ul></div>
+            <div><h4>Technical Skills</h4><p><strong>Frontend:</strong> HTML5, CSS3, JavaScript, Responsive Web Design<br><strong>Backend:</strong> Python, Flask, SQLite<br><strong>Tools:</strong> Git, GitHub, VS Code, Render<br><strong>Creative:</strong> UI/UX Design, Prototyping, Video Editing, AI-assisted Development</p></div>
+            <div><h4>Education</h4><p>Currently a student<br><span data-location>Rajasthan, India</span> <span aria-hidden="true">·</span> Independent Web Development</p></div>
+          </div>
+          <p class="resume-note">Update your contact details and project information in <code>js/config.js</code> before sharing.</p>
+        </article>
+      </section>
+
+      <section class="content-section section-anchor contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">07 / CONTACT</p>
+          <h2 id="contact-title">Let’s Build Something Great.</h2>
+          <p class="contact-intro">Have a project in mind? I’m available for freelance opportunities, collaborations and website development projects.</p>
+          <div class="contact-links">
+            <a class="contact-link" data-email-link><span class="contact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><strong>Email</strong><small data-email-display>Add email in js/config.js</small></span></a>
+            <a class="contact-link" data-whatsapp-link><span class="contact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-11.3 6.5L4 19l1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9c.4 2 2 3.6 4 4"/></svg></span><span><strong>WhatsApp</strong><small data-whatsapp-display>Add number in js/config.js</small></span></a>
+            <a class="contact-link" data-social="github" href="https://github.com/shahidkhan-dev" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true"><svg class="icon-line" viewBox="0 0 24 24"><path d="m8 17-5-5 5-5m8 10 5-5-5-5m-3 7 2-4"/></svg></span><span><strong>GitHub</strong><small data-social-label="github">github.com/shahidkhan-dev</small></span></a>
+          </div>
+        </div>
+        <form class="contact-form card reveal" id="contact-form">
+          <div class="form-field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required minlength="2"></div>
+          <div class="form-field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+          <div class="form-field form-field-wide"><label for="project-type">Project Type</label><select id="project-type" name="projectType">
+            <option value="Business Website Development">Business Website Development</option>
+            <option value="Responsive Website Design">Responsive Website Design</option>
+            <option value="Portfolio & Landing Page">Portfolio &amp; Landing Page</option>
+            <option value="WhatsApp Ordering Website">WhatsApp Ordering Website</option>
+            <option value="Other Collaboration">Other Collaboration</option>
+          </select></div>
+          <div class="form-field form-field-wide"><label for="project-message">Project Description</label><textarea id="project-message" name="message" rows="4" placeholder="Tell me about your goals, timeline, and what you’d like to build..." required minlength="10"></textarea></div>
+          <div class="form-bottom"><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p><button class="button button-primary" type="submit">Prepare Inquiry <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <div class="prepared-email" id="prepared-email" hidden>
+            <p>Your inquiry is ready below. No message has been sent. Set <code>contactRecipient</code> in <code>js/config.js</code> to open an email draft automatically.</p>
+            <textarea id="prepared-message" rows="6" readonly aria-label="Prepared message"></textarea>
+            <button class="button button-secondary button-small" type="button" data-copy-message>Copy Message</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> <span data-name>Shahid Khan</span>. Built with care.</span>
+      <div class="footer-links">
+        <a data-social="github" href="https://github.com/shahidkhan-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a data-social="linkedin" href="https://linkedin.com/in/shahidkhan-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal project-modal" id="project-modal" aria-labelledby="project-modal-title">
+    <div class="modal-inner">
+      <div class="modal-heading"><div><p class="section-kicker" id="project-modal-category"></p><h2 id="project-modal-title">Project</h2></div><button class="icon-button modal-close" type="button" data-close-modal aria-label="Close project details">×</button></div>
+      <div class="modal-image" id="project-modal-image"></div>
+      <p class="modal-description" id="project-modal-description"></p>
+      <div class="tag-list modal-tags" id="project-modal-tech"></div>
+      <div class="modal-actions"><span class="modal-link-note" id="project-modal-link-note"></span><a class="button button-secondary" id="project-modal-demo" target="_blank" rel="noopener noreferrer" hidden>Live Demo</a><a class="button button-primary" id="project-modal-github" target="_blank" rel="noopener noreferrer" hidden>Open Repository</a></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal resume-modal" id="resume-modal" aria-labelledby="resume-modal-title">
+    <div class="modal-inner">
+      <div class="modal-heading"><div><p class="section-kicker">DIGITAL RESUME</p><h2 id="resume-modal-title"><span data-name>Shahid Khan</span> — Resume</h2></div><button class="icon-button modal-close" type="button" data-close-modal aria-label="Close resume preview">×</button></div>
+      <div class="resume-preview">
+        <p><strong>Role:</strong> <span data-title>Independent Web Developer &amp; Digital Creator</span> · <span data-location>Rajasthan, India</span></p>
+        <p><strong>Summary:</strong> Passionate web developer and student creating clean interfaces, responsive layouts, and practical digital solutions for businesses.</p>
+        <p><strong>Core Stack:</strong> HTML5, CSS3, JavaScript, Responsive Web Design, Python, Flask, SQLite, Git, GitHub, VS Code, Render, UI/UX Design.</p>
+        <p><strong>Selected Work:</strong> Red Rose School Website, StudyHub, BROZA Clothing Website, Café QR Menu, FitRetain.</p>
+        <p><strong>Education:</strong> Currently a student · Rajasthan, India.</p>
+      </div>
+      <div class="modal-actions"><button class="button button-secondary" type="button" data-close-modal>Close</button></div>
+    </div>
+  </dialog>
+  <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top"><svg class="icon-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></a>
+</body>
+</html>
