@@ -21,7 +21,7 @@ window.PORTFOLIO_CONFIG = {
       imageAlt: "Add a Red Rose School project screenshot in js/config.js",
       tech: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
       github: "",
-      demo: ""
+      demo: "https://k30097180-bit.github.io/red-rose-sr.-sec.-school/"
     },
     {
       id: "studyhub",
