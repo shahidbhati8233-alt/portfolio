@@ -411,14 +411,22 @@
 
       const actions = document.createElement("div");
       actions.className = "project-actions";
-      const details = document.createElement("button");
-      details.type = "button";
+      const projectUrl = validWebUrl(project.demo) || validWebUrl(project.github);
+      const details = document.createElement(projectUrl ? "a" : "button");
       details.className = "project-details-link";
       details.append(document.createTextNode("View Project"), makeArrowIcon());
-      details.setAttribute("aria-label", "View project details for " + project.title);
-      details.addEventListener("click", function () {
-        openProject(project);
-      });
+      if (projectUrl) {
+        details.href = projectUrl;
+        details.target = "_blank";
+        details.rel = "noopener noreferrer";
+        details.setAttribute("aria-label", "Open " + project.title + " in a new tab");
+      } else {
+        details.type = "button";
+        details.setAttribute("aria-label", "View project details for " + project.title);
+        details.addEventListener("click", function () {
+          openProject(project);
+        });
+      }
       actions.appendChild(details);
       content.appendChild(actions);
       card.append(openButton, content);
